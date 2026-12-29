@@ -1,0 +1,9 @@
+{
+  "records": 24,
+  "total_duration_seconds": 1398,
+  "by_status": {
+    "closed": 7,
+    "open": 11,
+    "pending": 6
+  }
+}

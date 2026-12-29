@@ -1,0 +1,26 @@
+--- gate: lint (exit 0) ---
+All checks passed!
+
+--- gate: test (exit 1) ---
+test_current_data_is_valid (test_pipeline.DataTests.test_current_data_is_valid) ... ok
+test_duplicate_run_id_rejected (test_pipeline.RuleTests.test_duplicate_run_id_rejected) ... ok
+test_empty_input_rejected (test_pipeline.RuleTests.test_empty_input_rejected) ... ok
+test_header_only_rejected (test_pipeline.RuleTests.test_header_only_rejected) ... ok
+test_missing_value_rejected (test_pipeline.RuleTests.test_missing_value_rejected) ... ok
+test_negative_duration_rejected (test_pipeline.RuleTests.test_negative_duration_rejected) ... ok
+test_summary (test_pipeline.RuleTests.test_summary) ... FAIL
+
+======================================================================
+FAIL: test_summary (test_pipeline.RuleTests.test_summary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_pipeline.py", line 44, in test_summary
+    self.assertEqual(result["total_duration_seconds"], 82)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 82
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+FAILED (failures=1)
+

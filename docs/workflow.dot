@@ -1,0 +1,10 @@
+digraph CI {
+  rankdir=LR; node [shape=box, style="rounded,filled", fillcolor="#eef3fb", fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=10];
+  a [label="input/practice-data.csv\n(original)"]; b [label="data/pipeline-runs.csv\n(working copy)"];
+  p [label="push / pull request"]; l [label="Lint gate\n(ruff)", fillcolor="#fff2cc"];
+  t [label="Test gate\n(unittest)", fillcolor="#fff2cc"]; u [label="Build\nsummary.json", fillcolor="#e2f4e2"];
+  c [label="Sample build cases\n+ evidence artifact"]; x [label="Pipeline stops\n(red)", fillcolor="#fde2e2"];
+  a -> b -> p -> l; l -> t [label="pass"]; t -> u [label="pass"]; u -> c;
+  l -> x [label="fail"]; t -> x [label="fail"];
+}

@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All gates pass,All gates pass,PASS,evidence/T01.log
+T02,Empty input,test gate fails,test gate fails,PASS,evidence/T02.log
+T02b,Missing value,test gate fails,test gate fails,PASS,evidence/T02b.log
+T03,Constraint violation,test gate fails,test gate fails,PASS,evidence/T03.log
+T04,Lint error (unused import),lint gate fails,lint gate fails,PASS,evidence/T04.log
+T05,Code bug (wrong total),test gate fails,test gate fails,PASS,evidence/T05.log

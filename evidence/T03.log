@@ -1,0 +1,33 @@
+--- gate: lint (exit 0) ---
+All checks passed!
+
+--- gate: test (exit 1) ---
+test_current_data_is_valid (test_pipeline.DataTests.test_current_data_is_valid) ... FAIL
+test_duplicate_run_id_rejected (test_pipeline.RuleTests.test_duplicate_run_id_rejected) ... ok
+test_empty_input_rejected (test_pipeline.RuleTests.test_empty_input_rejected) ... ok
+test_header_only_rejected (test_pipeline.RuleTests.test_header_only_rejected) ... ok
+test_missing_value_rejected (test_pipeline.RuleTests.test_missing_value_rejected) ... ok
+test_negative_duration_rejected (test_pipeline.RuleTests.test_negative_duration_rejected) ... ok
+test_summary (test_pipeline.RuleTests.test_summary) ... ok
+
+======================================================================
+FAIL: test_current_data_is_valid (test_pipeline.DataTests.test_current_data_is_valid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_pipeline.py", line 21, in test_current_data_is_valid
+    self.assertEqual(errors, [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: Lists differ: ["line 2: duration_seconds '-5' must be a whole number of seconds, 0 or more"] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+"line 2: duration_seconds '-5' must be a whole number of seconds, 0 or more"
+
+- ["line 2: duration_seconds '-5' must be a whole number of seconds, 0 or more"]
++ []
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.032s
+
+FAILED (failures=1)
+
