@@ -1,0 +1,8 @@
+digraph C {
+  rankdir=LR; node [shape=box, style="rounded,filled", fillcolor="#eef3fb", fontname="Helvetica", fontsize=11];
+  a [label="input/practice-data.csv\n(original)"]; b [label="data/pipeline-runs.csv\n(working copy)"];
+  d [label="docker build\n(Dockerfile)"]; c [label="Container\nuser 10001 (non-root)", fillcolor="#e2f4e2"];
+  e [label="Environment\nAPP_ENV, APP_PORT, DATA_PATH", fillcolor="#fff2cc"];
+  o [label="/health\n/summary"]; x [label="Startup fails\n(exit 1)", fillcolor="#fde2e2"];
+  a -> b -> d -> c; e -> c; c -> o [label="valid"]; c -> x [label="invalid"];
+}
