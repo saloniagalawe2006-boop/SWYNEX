@@ -1,0 +1,10 @@
+digraph R {
+  rankdir=TB; node [shape=box, style="rounded,filled", fillcolor="#eef3fb", fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=10];
+  a [label="Original data -> working copy -> release folder"]; b [label="Stop live release, start new release"];
+  h [label="Health check", shape=diamond, fillcolor="#fff2cc"]; s [label="Smoke test", shape=diamond, fillcolor="#fff2cc"];
+  l [label="New release is live", fillcolor="#e2f4e2"]; r [label="Rollback: restart previous release\nand check it again", fillcolor="#fde2e2"];
+  g [label="Deployment log + results"];
+  a -> b -> h; h -> s [label="pass"]; s -> l [label="pass"]; h -> r [label="fail"]; s -> r [label="fail"];
+  l -> r [label="manual rollback", style=dashed]; l -> g; r -> g;
+}

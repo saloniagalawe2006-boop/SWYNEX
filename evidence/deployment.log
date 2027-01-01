@@ -1,0 +1,41 @@
+2027-01-01T15:36:38.588Z Environment: local preview, Windows, Python 3.13.14, port 61743
+2027-01-01T15:36:38.683Z DEPLOY v1.0.0 requested (live: none)
+2027-01-01T15:36:39.245Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.0.0'}
+2027-01-01T15:36:39.248Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:39.248Z   SUCCESS: v1.0.0 is live
+2027-01-01T15:36:39.251Z DEPLOY v1.1.0 requested (live: v1.0.0)
+2027-01-01T15:36:39.768Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.1.0'}
+2027-01-01T15:36:39.770Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:39.770Z   SUCCESS: v1.1.0 is live
+2027-01-01T15:36:39.775Z DEPLOY v1.2.0 requested (live: v1.1.0)
+2027-01-01T15:36:41.907Z   FAILED: STARTUP FAILED: input is empty
+2027-01-01T15:36:41.907Z ROLLBACK to v1.1.0
+2027-01-01T15:36:42.427Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.1.0'}
+2027-01-01T15:36:42.432Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:42.432Z   ROLLBACK COMPLETE: v1.1.0 is live
+2027-01-01T15:36:42.441Z DEPLOY v1.3.0 requested (live: v1.1.0)
+2027-01-01T15:36:44.582Z   FAILED: STARTUP FAILED: line 2: missing value for duration_seconds
+2027-01-01T15:36:44.582Z ROLLBACK to v1.1.0
+2027-01-01T15:36:45.098Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.1.0'}
+2027-01-01T15:36:45.103Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:45.103Z   ROLLBACK COMPLETE: v1.1.0 is live
+2027-01-01T15:36:45.109Z DEPLOY v1.4.0 requested (live: v1.1.0)
+2027-01-01T15:36:47.270Z   FAILED: STARTUP FAILED: line 2: duration_seconds '-5' must be a whole number of seconds, 0 or more
+2027-01-01T15:36:47.270Z ROLLBACK to v1.1.0
+2027-01-01T15:36:47.819Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.1.0'}
+2027-01-01T15:36:47.821Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:47.821Z   ROLLBACK COMPLETE: v1.1.0 is live
+2027-01-01T15:36:47.825Z DEPLOY v1.5.0 requested (live: v1.1.0)
+2027-01-01T15:36:48.374Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.5.0'}
+2027-01-01T15:36:48.388Z   FAILED: smoke test failed: (records, total seconds) is (24, 24), expected (24, 1398)
+2027-01-01T15:36:48.393Z ROLLBACK to v1.1.0
+2027-01-01T15:36:48.941Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.1.0'}
+2027-01-01T15:36:48.985Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:48.985Z   ROLLBACK COMPLETE: v1.1.0 is live
+2027-01-01T15:36:49.010Z DEPLOY v9.9.9 requested (live: v1.1.0)
+2027-01-01T15:36:49.010Z   refused: release v9.9.9 does not exist; live release untouched
+2027-01-01T15:36:49.071Z MANUAL ROLLBACK from v1.1.0 to v1.0.0
+2027-01-01T15:36:49.072Z DEPLOY v1.0.0 requested (live: v1.1.0)
+2027-01-01T15:36:52.038Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.0.0'}
+2027-01-01T15:36:52.600Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:52.601Z   SUCCESS: v1.0.0 is live

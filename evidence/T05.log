@@ -1,0 +1,10 @@
+T05 Constraint violation
+Expected: rolled-back; live release v1.1.0
+Observed: rolled-back; live release v1.1.0
+
+2027-01-01T15:36:45.109Z DEPLOY v1.4.0 requested (live: v1.1.0)
+2027-01-01T15:36:47.270Z   FAILED: STARTUP FAILED: line 2: duration_seconds '-5' must be a whole number of seconds, 0 or more
+2027-01-01T15:36:47.270Z ROLLBACK to v1.1.0
+2027-01-01T15:36:47.819Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.1.0'}
+2027-01-01T15:36:47.821Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:47.821Z   ROLLBACK COMPLETE: v1.1.0 is live

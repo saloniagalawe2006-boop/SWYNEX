@@ -1,0 +1,11 @@
+T06 Healthy but wrong totals
+Expected: rolled-back; live release v1.1.0
+Observed: rolled-back; live release v1.1.0
+
+2027-01-01T15:36:47.825Z DEPLOY v1.5.0 requested (live: v1.1.0)
+2027-01-01T15:36:48.374Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.5.0'}
+2027-01-01T15:36:48.388Z   FAILED: smoke test failed: (records, total seconds) is (24, 24), expected (24, 1398)
+2027-01-01T15:36:48.393Z ROLLBACK to v1.1.0
+2027-01-01T15:36:48.941Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.1.0'}
+2027-01-01T15:36:48.985Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:48.985Z   ROLLBACK COMPLETE: v1.1.0 is live

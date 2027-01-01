@@ -1,0 +1,9 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal first deployment,deployed; live release v1.0.0,deployed; live release v1.0.0,PASS,evidence/T01.log
+T02,Normal upgrade,deployed; live release v1.1.0,deployed; live release v1.1.0,PASS,evidence/T02.log
+T03,Empty input,rolled-back; live release v1.1.0,rolled-back; live release v1.1.0,PASS,evidence/T03.log
+T04,Missing value,rolled-back; live release v1.1.0,rolled-back; live release v1.1.0,PASS,evidence/T04.log
+T05,Constraint violation,rolled-back; live release v1.1.0,rolled-back; live release v1.1.0,PASS,evidence/T05.log
+T06,Healthy but wrong totals,rolled-back; live release v1.1.0,rolled-back; live release v1.1.0,PASS,evidence/T06.log
+T07,Release does not exist,refused; live release v1.1.0,refused; live release v1.1.0,PASS,evidence/T07.log
+T08,Manual rollback,deployed; live release v1.0.0,deployed; live release v1.0.0,PASS,evidence/T08.log

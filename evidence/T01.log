@@ -1,0 +1,8 @@
+T01 Normal first deployment
+Expected: deployed; live release v1.0.0
+Observed: deployed; live release v1.0.0
+
+2027-01-01T15:36:38.683Z DEPLOY v1.0.0 requested (live: none)
+2027-01-01T15:36:39.245Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.0.0'}
+2027-01-01T15:36:39.248Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:39.248Z   SUCCESS: v1.0.0 is live

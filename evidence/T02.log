@@ -1,0 +1,8 @@
+T02 Normal upgrade
+Expected: deployed; live release v1.1.0
+Observed: deployed; live release v1.1.0
+
+2027-01-01T15:36:39.251Z DEPLOY v1.1.0 requested (live: v1.0.0)
+2027-01-01T15:36:39.768Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.1.0'}
+2027-01-01T15:36:39.770Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:39.770Z   SUCCESS: v1.1.0 is live

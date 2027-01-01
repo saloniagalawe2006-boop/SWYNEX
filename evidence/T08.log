@@ -1,0 +1,9 @@
+T08 Manual rollback
+Expected: deployed; live release v1.0.0
+Observed: deployed; live release v1.0.0
+
+2027-01-01T15:36:49.071Z MANUAL ROLLBACK from v1.1.0 to v1.0.0
+2027-01-01T15:36:49.072Z DEPLOY v1.0.0 requested (live: v1.1.0)
+2027-01-01T15:36:52.038Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.0.0'}
+2027-01-01T15:36:52.600Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:52.601Z   SUCCESS: v1.0.0 is live

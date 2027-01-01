@@ -1,0 +1,10 @@
+T03 Empty input
+Expected: rolled-back; live release v1.1.0
+Observed: rolled-back; live release v1.1.0
+
+2027-01-01T15:36:39.775Z DEPLOY v1.2.0 requested (live: v1.1.0)
+2027-01-01T15:36:41.907Z   FAILED: STARTUP FAILED: input is empty
+2027-01-01T15:36:41.907Z ROLLBACK to v1.1.0
+2027-01-01T15:36:42.427Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.1.0'}
+2027-01-01T15:36:42.432Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:42.432Z   ROLLBACK COMPLETE: v1.1.0 is live

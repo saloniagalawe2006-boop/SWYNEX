@@ -1,0 +1,10 @@
+T04 Missing value
+Expected: rolled-back; live release v1.1.0
+Observed: rolled-back; live release v1.1.0
+
+2027-01-01T15:36:42.441Z DEPLOY v1.3.0 requested (live: v1.1.0)
+2027-01-01T15:36:44.582Z   FAILED: STARTUP FAILED: line 2: missing value for duration_seconds
+2027-01-01T15:36:44.582Z ROLLBACK to v1.1.0
+2027-01-01T15:36:45.098Z   health check ok: {'status': 'ok', 'environment': 'test', 'release': 'v1.1.0'}
+2027-01-01T15:36:45.103Z   smoke test ok: records=24 total_duration_seconds=1398
+2027-01-01T15:36:45.103Z   ROLLBACK COMPLETE: v1.1.0 is live
